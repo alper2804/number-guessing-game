@@ -1,0 +1,30 @@
+import java.util.Scanner;
+public class aSayıbulmaoyunu {
+
+	public static void main(String[] args) {
+		Scanner input = new Scanner(System.in);
+		 int a =(int)(Math.random()*10)+1;
+		 System.out.print("1 ile 99 arasında tam sayı girin:");
+		 int b = input.nextInt();
+		 
+		 while(b!=a) {
+			 
+				 
+				 
+				  if(b<a) {
+					 System.out.print("Daha büyük bir sayı girin:");
+					  b = input.nextInt();
+				 }
+			     else  if (b>a) {
+					 System.out.print("Daha küçük bir sayı girin:");
+					 b = input.nextInt();
+				 	 
+		 }
+		 }
+		  if(b==a) {
+			 System.out.print("Tebrikler buldunuz");
+		 }
+
+	}
+
+}
